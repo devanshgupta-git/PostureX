@@ -6,7 +6,6 @@ __pycache__/
 *.pyc
 .env
 .venv
-posturex-ai/
 
 # Conda
 .conda/
@@ -15,3 +14,6 @@ envs/
 # OS
 .DS_Store
 Thumbs.db
+
+# ML Models (too large for GitHub)
+ai_service/models/*.pkl
